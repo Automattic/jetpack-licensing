@@ -5,7 +5,7 @@
 	"type": "jetpack-library",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-connection": "^9.24.1-alpha"
+		"automattic/jetpack-connection": "^9.25.0-alpha"
 	},
 	"require-dev": {
 		"automattic/phpunit-select-config": "^1.0.13-alpha",
